@@ -55,7 +55,7 @@ If an imaged organism cannot be identified to taxonomic level with at least 75% 
 
 4) You can stop image annotation at any point by simply quitting the program. The annotations are saved continuously in the output file. Note, switching to another classification tab ends the current annotation effort. 
 
-<>
+
 ## Output file
 The output file is located in the same directory as the (Test_Identification) folder containing all images for taxa identification. Output file is specific to the image folder. The file name has the following format: 
 
