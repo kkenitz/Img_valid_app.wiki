@@ -1,6 +1,6 @@
 Welcome to the Img_valid_app wiki!
 
-# Classification options (tabs)
+# Annotation options (tabs)
 The software is designed for two types of image annotation:
 (1) **Time-series error quantification**: this option is used to validate the output of automated classifier on the yes/no (or correct/incorrect) basis. 
 (2) **Taxonomic identification (phytoplankton or zooplankton)**: this option is used for manual classification of organisms from the images captured by the camera.
