@@ -8,7 +8,7 @@ The software is designed for two types of image annotation:
 **TO START: Select the appropriate tab to begin your project.**
 
 
-# Time-series error quantification (tab 1)
+# TAB 1: Time-series error quantification
 ## Image classification
 1) Provide the path to the (Test_ErrorQuantification) folder **containing** taxa-specific subfolders (and **NOT** the path to the taxa-specific folder itself!). A dialogue window will appear to confirm the selection of the directory. Click ‘_Confirm_’.
 
@@ -39,7 +39,7 @@ The output file is located in the (Test_ErrorQuantification) folder containing t
 The software saves the annotations on one-by-one basis. This means you can exit the program at any point and continue with your annotation effort later. 
 
 
-# Taxonomic identification: Phytoplankton (tab 2) or zooplankton (tab 3)
+# TAB 2 & 3: Taxonomic identification: Phytoplankton & zooplankton
 ## Image classification
 1) Provide the path to the (Test_Identification) folder **containing all images**. A dialogue window will appear to confirm the selection of the directory. Click _‘Confirm’_.
 
